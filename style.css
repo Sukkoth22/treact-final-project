@@ -257,6 +257,26 @@ QUALITY WORK ↓
 
 */
 
+.quality__img--wrapper {
+    width: 50%;
+}
+
+.quality__img {
+    width: 100%;
+}
+
+.btn {
+    background-color: #6415ff;
+    color: #f7fafc;
+    padding: 12px 32px;
+    border-radius: 500px;
+    font-size: 14px;
+    font-weight: 700;
+    text-decoration: none;
+    display: inline-block;
+    margin-top: 32px;
+}
+
 #quality .row {
     display: flex;
     justify-content: space-between;
