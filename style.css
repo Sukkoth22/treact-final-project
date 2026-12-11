@@ -1109,6 +1109,13 @@ MOBILE RESPONSIVENESS ↓
         margin-top: 64px;
         text-align: center;
     }
+    .steps__img--wrapper::after {
+        bottom: -24px;
+        height: 64px;
+    }
+    .steps__description {
+        margin-top: 96px;
+    }
 }
 
 @media (max-width: 640px) {
