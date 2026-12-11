@@ -1012,6 +1012,12 @@ MOBILE RESPONSIVENESS ↓
 @media (max-width: 1024px) {
     .btn__menu {
         display: block;
+        .features {
+            max-width: 768px;
+        }
+        .feature {
+            width: 50%;
+        }
     }
     header .row {
         flex-direction: column;
@@ -1056,5 +1062,12 @@ MOBILE RESPONSIVENESS ↓
     }
     main {
         margin-bottom: 80px;
+    }
+    .features {
+        justify-content: center;
+    }
+    .feature {
+        width: 100%;
+        max-width: 384px;
     }
 }
