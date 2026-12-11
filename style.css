@@ -1039,6 +1039,30 @@ MOBILE RESPONSIVENESS ↓
         margin-top: 24px;
         margin-left: 0;
     }
+    .nav__links {
+        display: none;
+    }
+    .header__description,
+    .header__img--wrapper {
+        width: 100%;
+        max-width: 512px;
+        margin: 0 auto;
+    }
+    .header__description {
+        text-align: center;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+    h1 {
+        font-size: 30px;
+    }
+    .section__title {
+        font-size: 36px;
+    }
+    .header__customers--img {
+        padding-right: 0;
+    }
 }
 
 @media (max-width: 768px) {
@@ -1098,5 +1122,18 @@ MOBILE RESPONSIVENESS ↓
     }
     .start__button:nth-child(2) {
         margin-top: 16px;
+    }
+    .header__email {
+        flex-direction: column;
+        height: auto;
+    }
+    .header__email--input {
+        position: static;
+        padding: 16px 0 16px 32px;
+    }
+    .header__email--btn {
+        width: 100%;
+        padding: 16px 0;
+        margin: 16px 0;
     }
 }
