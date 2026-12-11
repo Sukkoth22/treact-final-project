@@ -867,6 +867,8 @@ START / CALL TO ACTION ↓
 .start__buttons {
     display: flex;
     justify-content: flex-end;
+    width: 50%;
+    margin-left: auto;
 }
 
 .start__button {
@@ -942,7 +944,7 @@ footer {
 .footer__divider {
     width: 100%;
     height: 2px;
-    margin: 64px 0 32px;
+    margin: 64px 0px;
     background: rgb(116, 44, 255);
 }
 
