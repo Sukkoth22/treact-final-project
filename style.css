@@ -1018,6 +1018,19 @@ MOBILE RESPONSIVENESS ↓
         .feature {
             width: 50%;
         }
+        .start__row {
+            flex-direction: column;
+        }
+        .start__title {
+            text-align: center;
+            width: 100%;
+            max-width: 512px;
+        }
+        .start__buttons {
+            width: auto;
+            margin-top: 24px;
+            margin-left: 0;
+        }
     }
     header .row {
         flex-direction: column;
